@@ -9,8 +9,6 @@ import sys
 import tempfile
 import unittest
 import zipfile
-from pathlib import Path
-from unittest.mock import patch
 from xml.etree.ElementTree import Element, SubElement
 
 # Add script directory to path
@@ -19,7 +17,6 @@ from extract_brand_style import (
     extract_brand_style,
     _hex_from_rgb,
     _parse_color,
-    _extract_theme_colors,
     _build_design_tokens,
 )
 
