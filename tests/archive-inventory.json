@@ -111,31 +111,31 @@
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/guard-activate-onboarding.zip",
     "entries": 8,
-    "sha256": "6b936a1a312364ac0a4dd0d27859349e5b46dc7ba3ca1c442a8d76cdf409aeef"
+    "sha256": "440423b70e5544f483031abedca269e5347c8a5d8c33faecbc531174372a978c"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/guard-defend-renewal.zip",
     "entries": 8,
-    "sha256": "9d9a6f9569b5f27ad46b98c46aec38b0de01d624ab5c709af39dae3df46a7246"
+    "sha256": "a943226a7c255ceaffab0d4fe7336edc20c76ada6abfde39b28bd74e5f5a09fd"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/guard-gauge-diagnostic.zip",
     "entries": 7,
-    "sha256": "cdca423f8ccae51282ccdb75f6feb96ad671ebb91b24ea4c6d2f0697c73ed4aa"
+    "sha256": "05db42e8e8cec17c1df6f307cc3093ace2c626609071acf58f35a2dd7e84393f"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/guard-review-qbr.zip",
     "entries": 8,
-    "sha256": "f8973d123d797058004d4f0aaf40541d97799f31cbbc08630072b69ffc282fff"
+    "sha256": "bc145462e08b11410ad30963ab29d3153cbb7b14b6f8a2d585b7190481c88760"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/guard-uplift-expansion.zip",
     "entries": 8,
-    "sha256": "bb5853d9bdf2cac1fed3ecccd0b28a55cd210e9a443f2281510adf473719e4da"
+    "sha256": "583468908b0d57a963d991fc1899006a0d5bac27b828ad38ac5822188fb58afb"
   },
   {
     "repo": "helix-gtm-suite",

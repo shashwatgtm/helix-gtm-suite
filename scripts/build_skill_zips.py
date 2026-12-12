@@ -2,8 +2,9 @@
 tests/archive-inventory.json, the file tests/test_archives.py checks.
 
 Each ZIP holds exactly the files Git has for skills/<skill>/, named
-<skill>/<path> with forward slashes, the same bytes as in Git (no line ending
-changes). A ZIP whose contents already match is left as it is, so its bytes
+<skill>/<path> with forward slashes, the exact bytes of a Git
+export with CRLF text endings, as used by the distributed archives.
+A ZIP whose contents already match is left as it is, so its bytes
 and hash do not change. Others are written again with fixed timestamps, so a
 rebuild of the same source gives the same file.
 
@@ -35,7 +36,7 @@ SKIP_PREFIXES = ("optise-helix-",)
 def git_source():
     """Files under skills/ in the current Git index, as {skill: {name: bytes}}."""
     tree = subprocess.check_output(["git", "-C", str(ROOT), "write-tree"], text=True).strip()
-    raw = subprocess.check_output(["git", "-C", str(ROOT), "archive", "--format=tar", tree, "skills"])
+    raw = subprocess.check_output(["git", "-C", str(ROOT), "-c", "core.autocrlf=true", "archive", "--format=tar", tree, "skills"])
     skills = {}
     with tarfile.open(fileobj=io.BytesIO(raw)) as t:
         for m in t:
