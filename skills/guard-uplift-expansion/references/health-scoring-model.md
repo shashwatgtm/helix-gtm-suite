@@ -2,7 +2,7 @@
 
 ## 6-Signal Weighted Diagnostic
 
-Total score: 0-100. Each signal has a defined weight and scoring scoring methodology.
+Total score: 0-100. Each signal has a defined weight and scoring rubric.
 
 ### Signal 1: Product Adoption (0-20 points, weight 20%)
 

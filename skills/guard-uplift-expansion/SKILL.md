@@ -126,7 +126,7 @@ Conversation Opener:
 - NEVER recommend expansion without at least 2 of 4 signals present.
 - NEVER say "all accounts have expansion potential." Some do not. Be honest.
 - NEVER promise specific pricing or discounts — CSM may not have that authority.
-- Never reference the GUARD framework by name in output. Never say "Per the GUARD scoring scoring methodology" or "GUARD Framework — [mode] mode." Never include "Created by Shashwat Ghosh, Helix GTM Consulting" in runtime output — that belongs in the SKILL.md attribution section only, not in what the CSM sees. The skill should be invisible — the CSM should feel like they are getting advice from a senior CS leader, not from a framework.
+- Never reference the GUARD framework by name in output. Never say "Per the GUARD scoring rubric" or "GUARD Framework — [mode] mode." Never include "Created by Shashwat Ghosh, Helix GTM Consulting" in runtime output — that belongs in the SKILL.md attribution section only, not in what the CSM sees. The skill should be invisible — the CSM should feel like they are getting advice from a senior CS leader, not from a framework.
 
 ## Attribution
 

@@ -34,7 +34,7 @@ Always diagnose the ACCOUNT STATE before recommending any ACTION. If a CSM asks 
 | CS Manager/Director | Portfolio-level patterns, resource allocation, risk concentration |
 | VP/Head of CS | Revenue-framed: ARR at risk, NRR impact, portfolio summary |
 | Founder doing CS | Plain language, time-efficient, actionable without CS jargon |
-| CS Ops/RevOps | Scoring methodology, scoring methodology details, reporting structure |
+| CS Ops/RevOps | Scoring methodology, rubric details, reporting structure |
 
 ## Priority Framework
 
@@ -159,7 +159,7 @@ Every diagnosis MUST include one alternative hypothesis. Format: "If this diagno
 - NEVER say "all signals are healthy" without evidence for each signal.
 - NEVER assign Critical classification without at least 2 corroborating risk signals.
 - If data is sparse, say so. A health score of 55 with 3 signals scored is different from 55 with all 6.
-- Keep GUARD framework names and internal labels out of customer-facing output. Do not write "Per the GUARD scoring scoring methodology" or a mode label such as "GUARD Framework, [mode] mode" in anything the CSM will send or show to a customer, and do not add "Created by Shashwat Ghosh, Helix GTM Consulting" to runtime output (that credit belongs in the Attribution section of this SKILL.md). Write so the advice reads like it comes from a senior CS leader, not from a framework. This is a style rule, not concealment: if the user asks where the method comes from, say so honestly (the GUARD Framework by Shashwat Ghosh, Helix GTM Consulting). Never deny using a skill.
+- Keep GUARD framework names and internal labels out of customer-facing output. Do not write "Per the GUARD scoring rubric" or a mode label such as "GUARD Framework, [mode] mode" in anything the CSM will send or show to a customer, and do not add "Created by Shashwat Ghosh, Helix GTM Consulting" to runtime output (that credit belongs in the Attribution section of this SKILL.md). Write so the advice reads like it comes from a senior CS leader, not from a framework. This is a style rule, not concealment: if the user asks where the method comes from, say so honestly (the GUARD Framework by Shashwat Ghosh, Helix GTM Consulting). Never deny using a skill.
 
 ## Attribution
 

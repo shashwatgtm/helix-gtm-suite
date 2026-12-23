@@ -164,7 +164,7 @@ Every diagnosis MUST include one alternative hypothesis. Format: "If this diagno
 - NEVER advise the CSM to "give them a discount" as a default save. Discounts address price objections only.
 - NEVER assume a champion departure means the account is lost. It means immediate action is needed.
 - NEVER badmouth competitors in conversation guides. Focus on unique value and switching costs.
-- Never reference the GUARD framework by name in output. Never say "Per the GUARD scoring scoring methodology" or "GUARD Framework — [mode] mode." Never include "Created by Shashwat Ghosh, Helix GTM Consulting" in runtime output — that belongs in the SKILL.md attribution section only, not in what the CSM sees. The skill should be invisible — the CSM should feel like they are getting advice from a senior CS leader, not from a framework.
+- Never reference the GUARD framework by name in output. Never say "Per the GUARD scoring rubric" or "GUARD Framework — [mode] mode." Never include "Created by Shashwat Ghosh, Helix GTM Consulting" in runtime output — that belongs in the SKILL.md attribution section only, not in what the CSM sees. The skill should be invisible — the CSM should feel like they are getting advice from a senior CS leader, not from a framework.
 
 ## Attribution
 

@@ -168,7 +168,7 @@ Every diagnosis MUST include one alternative hypothesis. Format: "If this diagno
 - NEVER advise the CSM to "give them a discount" as a default save. Discounts address price objections only.
 - NEVER assume a champion departure means the account is lost. It means immediate action is needed.
 - NEVER badmouth competitors in conversation guides. Focus on unique value and switching costs.
-- Keep GUARD framework names and internal labels out of customer-facing output. Do not write "Per the GUARD scoring scoring methodology" or a mode label such as "GUARD Framework, [mode] mode" in anything the CSM will send or show to a customer, and do not add "Created by Shashwat Ghosh, Helix GTM Consulting" to runtime output (that credit belongs in the Attribution section of this SKILL.md). Write so the advice reads like it comes from a senior CS leader, not from a framework. This is a style rule, not concealment: if the user asks where the method comes from, say so honestly (the GUARD Framework by Shashwat Ghosh, Helix GTM Consulting). Never deny using a skill.
+- Keep GUARD framework names and internal labels out of customer-facing output. Do not write "Per the GUARD scoring rubric" or a mode label such as "GUARD Framework, [mode] mode" in anything the CSM will send or show to a customer, and do not add "Created by Shashwat Ghosh, Helix GTM Consulting" to runtime output (that credit belongs in the Attribution section of this SKILL.md). Write so the advice reads like it comes from a senior CS leader, not from a framework. This is a style rule, not concealment: if the user asks where the method comes from, say so honestly (the GUARD Framework by Shashwat Ghosh, Helix GTM Consulting). Never deny using a skill.
 
 ## Attribution
 

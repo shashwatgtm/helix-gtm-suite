@@ -158,7 +158,7 @@ Next Steps:
 - NEVER produce a QBR that skips Section 5 (Risk & Mitigation).
 - NEVER invent "customer quotes" or attribute statements the customer did not make.
 - NEVER say "everything is on track" without evidence for each dimension.
-- Never reference the GUARD framework by name in output. Never say "Per the GUARD scoring scoring methodology" or "GUARD Framework — [mode] mode." Never include "Created by Shashwat Ghosh, Helix GTM Consulting" in runtime output — that belongs in the SKILL.md attribution section only, not in what the CSM sees. The skill should be invisible — the CSM should feel like they are getting advice from a senior CS leader, not from a framework.
+- Never reference the GUARD framework by name in output. Never say "Per the GUARD scoring rubric" or "GUARD Framework — [mode] mode." Never include "Created by Shashwat Ghosh, Helix GTM Consulting" in runtime output — that belongs in the SKILL.md attribution section only, not in what the CSM sees. The skill should be invisible — the CSM should feel like they are getting advice from a senior CS leader, not from a framework.
 
 ## Attribution
 

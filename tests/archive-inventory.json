@@ -3,294 +3,294 @@
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/account-health-check.zip",
     "entries": 7,
-    "sha256": "d29a78ea50cd99164b952020d71eecab67e0507bbf6f9e767df69f890e6c4f04"
+    "sha256": "63049b27fe2dae8caefa83f1f6b7af60b696aa32fc8fb977e6d5f06cc9bf81b1"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/account-research.zip",
     "entries": 10,
-    "sha256": "59d45a033127f98644ba1feaa15c0d05d4004c859811d2288cb6752523fe10da"
+    "sha256": "2caf8afd4d11f195bbdf11d2cb07e458df12fca63d589f5b59963843861913fd"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/buying-role-hypotheses.zip",
     "entries": 8,
-    "sha256": "658dc39b2e13018398a61dc15c0092191b59e36f352404c0fda229c8cdbda53f"
+    "sha256": "b56cf85a67f4fddee9f1124b1491e8be1e80ca90b6bebbeb28eca0e9aee4b8b5"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/claims-fact-check.zip",
     "entries": 9,
-    "sha256": "4aa92743d3d6dcb004061da76b245316a4ea683246fea161562aef2993bec080"
+    "sha256": "c628e9c7239a3bbd6494d0423fa57bca7a778c53a80876829df93866b3640da4"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/competitive-intelligence.zip",
     "entries": 4,
-    "sha256": "49e1223eab9a3be980d239473d31ad8e95cda90639bb9129476c60f1dcf28b26"
+    "sha256": "bea66ad93f6daa9a6b37f313dd335ef227de241a7cbe7f3e83f8d601e335d876"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/competitive-intelligence-market-research.zip",
     "entries": 79,
-    "sha256": "aea2905bd4518ac03b9b8bb9e035e44826a6602535f3c6b75baab1ef75e14c30"
+    "sha256": "d7b8e792d5d3b80881faac8ae16f1f5ac023864cd593ba3c2c0987fe7de6a8a7"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/content-writing-thought-leadership.zip",
     "entries": 9,
-    "sha256": "c8bc5a1219e2857329998f9aaa5b7ee0fa2f9ce48b89714e24c9fe849a583ad4"
+    "sha256": "c61747155526f68dbfe502ec5ee5b765504adccaa5b7d77ab435f53713659549"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/craft-context-engineering.zip",
     "entries": 4,
-    "sha256": "b926130e91634b87024cfe75b570aa3c45639fc782e18f4ef6c49ed3f6443475"
+    "sha256": "16fc6449f2c70b3d52c5ae4a1e3e5dd7ede767b9794ef134e1f4f5508089f86c"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/customer-interviews.zip",
     "entries": 9,
-    "sha256": "e58178b0f1b8bce7a5c9a131c104e8b7a709caf0a7df9a6e9faeafd2cd4dcb10"
+    "sha256": "08274e1bae8ff8a84cc59943bd04d5f76df7e4d5f18ada3c44daa28f74e56382"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/deal-review-and-close-plan.zip",
     "entries": 10,
-    "sha256": "e2371281f1f1519117669bcff893e2881acbf78277a0a005113b857051d2c083"
+    "sha256": "c8c79effd385fa805e6d603f870df662d1b5b6312227547fbea3e28f0f883a96"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/discovery-and-buying-group.zip",
     "entries": 8,
-    "sha256": "b245aa7cea4842712a22e3e2d719b67f284c4792a07a7a2fd17c3883ccb68c6a"
+    "sha256": "110354f827a11189af87e3e4971477bef7aae6027ba5689b56dba45c059a84ca"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/epic-motion-diagnostic.zip",
     "entries": 4,
-    "sha256": "110a29702c7db5638b51a15d3d1722a255078c4b4b3aa59317379e4ba2ed0dee"
+    "sha256": "4d6fdf9f2bf0d94ddda677f97a99fdcabab319ffd4f266cbbe21f8c96d9a1add"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/event-follow-up-engine.zip",
     "entries": 11,
-    "sha256": "82d9f6e48eff630d6dd2b3a16f6ab4d7d7a339b8fd17aa32d9888f10a73abe05"
+    "sha256": "2acde1946d60d51c1cfdb8ee31f30e41cd2239577ae9c39f432a10f59aa5f0d9"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/event-planner.zip",
     "entries": 13,
-    "sha256": "6d9eee418b79d6085e806cf4946813cf88136bfb79f30018d4bbbc76ecc0b3f4"
+    "sha256": "04f6472eb630d93a23e6b31af69d95f2963b9585cbe90b2efd87ffaacf2dce3a"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/event-speaker-kit.zip",
     "entries": 12,
-    "sha256": "61930c73cbe1a1f4a50392d0795e7a43e7f1d79b70a3beaa270b3d534348c760"
+    "sha256": "683983b29157bcb35140bf45c2be9eceed2dcdaa1c156b24f68f5a6c6bbed77a"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/evidence-research-asset.zip",
     "entries": 14,
-    "sha256": "a2b4228844fb7105456f9a037e902506e13d63ba170ee00517facea17098919d"
+    "sha256": "941c40c707dde5727e6efdeb748c7dbde16c60845f75a19dc25bef0f5cc6f5ac"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/executive-morning-briefing.zip",
     "entries": 14,
-    "sha256": "d314d5e16816981c437bc37887506de101302fd0004ef44eefa2fdcba60388d6"
+    "sha256": "cc0efb012bbc1dc14ba2467dd587b221aa1db671f0815fdc9ae5acd42b75ef25"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/gtm-motion-picker.zip",
     "entries": 4,
-    "sha256": "c68c68a38539b617bb8fba013fa5c2ea25e412800b23e8d444f8eff0f9c70529"
+    "sha256": "122eca4a17c3706c67398ed5d9106f544a8da02568a4d815d0f1efb86a50ef0b"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/guard-activate-onboarding.zip",
     "entries": 8,
-    "sha256": "440423b70e5544f483031abedca269e5347c8a5d8c33faecbc531174372a978c"
+    "sha256": "426f61a6660a24617d3f9432383299fbb6466bd169480a6dd3993a7a1b3724d5"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/guard-defend-renewal.zip",
     "entries": 8,
-    "sha256": "a943226a7c255ceaffab0d4fe7336edc20c76ada6abfde39b28bd74e5f5a09fd"
+    "sha256": "368a5863efe1d6fba465f6d442b2f7f56056bec9a5f8c729e4b1d9735f80ac50"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/guard-gauge-diagnostic.zip",
     "entries": 7,
-    "sha256": "05db42e8e8cec17c1df6f307cc3093ace2c626609071acf58f35a2dd7e84393f"
+    "sha256": "52ca5face30a77f7671fa8ee92362a56168a5a062d30269d9b1cffd33acf0fb9"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/guard-review-qbr.zip",
     "entries": 8,
-    "sha256": "bc145462e08b11410ad30963ab29d3153cbb7b14b6f8a2d585b7190481c88760"
+    "sha256": "ee305052dfe809b7e7df7c2dc68bbd85df8548198551f66e1e39d9cecd78e2c6"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/guard-uplift-expansion.zip",
     "entries": 8,
-    "sha256": "583468908b0d57a963d991fc1899006a0d5bac27b828ad38ac5822188fb58afb"
+    "sha256": "cca56b1d2581e36a11e133e4d625544a0788ee766f3e89f349cc6a095a32eeba"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/handcrafted-voice-audit.zip",
     "entries": 8,
-    "sha256": "e9118766c94095ee29b70cc3552cb34237222534789c9626d51df3469fe2e676"
+    "sha256": "79c21834a70eef3b780f4b201f8082dd960f02c278b3c59dfe0dc6cc5e8096b7"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/helix-mcp-craft-content.zip",
     "entries": 4,
-    "sha256": "c6d03c3728f7fbd93351e10227727f7a2cc9e1953aaa259ee238d92fca26f963"
+    "sha256": "0d3b34e8e88fbfdb3c161150c07813af1de87bbae9b035246058630515065b49"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/helix-mcp-craft-gtm.zip",
     "entries": 4,
-    "sha256": "aebe0ed2404cbd7da55cb5a9c3794e39bf3c2f0a1100a024b2fa2bc4dcfb5815"
+    "sha256": "8c89deb16b4372809038bddedcf5f0377b3ac46b2f281ed6fdc1a5221cf8e175"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/helix-mcp-gtm-alpha.zip",
     "entries": 4,
-    "sha256": "4bb3d0d916d055791f875112b0709ee9c31750f78f95dd6fcf90398b80503782"
+    "sha256": "c1bdabf7f3d4d30a70ecc992d7acbad0aec291e7228c44596c188835e2ddaea1"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/helix-mcp-icp-intelligence.zip",
     "entries": 4,
-    "sha256": "b86f5ae0d139fe55f415a7bfdfcf2bd1832d449b8ed2e9c40e7eebba7398a6e3"
+    "sha256": "8e17e6661816e0a6880913c41c74a50ae6def49d7b3055c39acb26cf99102be7"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/helix-mcp-impact-positioning.zip",
     "entries": 4,
-    "sha256": "60126d4be7eecb158ae852718325d355bd1b1594809af4a6fbba1ec3cefe5ec0"
+    "sha256": "f2e9022c2136e91f1473e5d22269bb287e4be5da3e54c9ab76b6b7de752253f0"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/helix-mcp-revenue-enablement.zip",
     "entries": 4,
-    "sha256": "5a7a96ed0ace7656c5c4af7d26e950ff788d5b53d405d7fa98f913582a1fe784"
+    "sha256": "1bdf98ea046cac52a76021f4bc3f092ea4ace290d08c09710edcdde1f8cbd2cc"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/icp-review.zip",
     "entries": 10,
-    "sha256": "e87172a7779069a53eeea473c2b38b515500c69d107e6f584b861c4469dbf4f1"
+    "sha256": "4883c1c37d74887e13755d42c1f09c2ffbe08af27850bfe8971513bc69630628"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/impact-quick-positioning.zip",
     "entries": 4,
-    "sha256": "d51ad1698db7457a6eb98f6ef4c72775d2df4a8a6a527d5e1b31e3622d173a8f"
+    "sha256": "6f987ba2ee677e20a6fa71097ca201aa55ba7c2b921e76d9e8046b4e9e1739a8"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/lead-scoring-model.zip",
     "entries": 8,
-    "sha256": "e8accfd004cf2fce7a520d9cc6796714af6c68448b76e3389b449e3c9bdfd497"
+    "sha256": "398031b55d393f905ee78110db7ca08dd740afc6166df5653314acc48149fa5a"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/meeting-prep-debrief.zip",
     "entries": 4,
-    "sha256": "3038ff3be6ac5b3bc406da56e3a193888628d0fd92f41e4f02fe78f0c9e66f23"
+    "sha256": "007b0b39c6ebf506440a24809c512cc4948a84769a73c045aac21ec16bdebfe4"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/negotiation-and-champion.zip",
     "entries": 9,
-    "sha256": "9f35264bae23b50d03de2fef61d3d41ffaee29f29a8c66b80c08520e1fb2f5d4"
+    "sha256": "42bfc9b5adb47cff52918f1f394d39b7026c6d9985ae606c26e6467ed4ea8bed"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/newsletter-creation-curation.zip",
     "entries": 14,
-    "sha256": "9508f9efa407c626289c8fb1d73d5adb6d703d1bdacdb4d3c7d5bf5030589251"
+    "sha256": "28d2f64567c6a29a5922ae148e9fa058dcd146cb5db54efd0e578a2f5a03c255"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/onboarding-plan.zip",
     "entries": 8,
-    "sha256": "72fc3db2f9f80e1f91931e15e3f33b5b3c3125be7f476a9c7efecc64cf0141d1"
+    "sha256": "83548ab76493cd396c28fa99e9affaceacefed9976de2d7c12f96f3c351e2ae5"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/personal-branding-authority.zip",
     "entries": 13,
-    "sha256": "9a4db8b33ce3f262294da510a1420ce8f604ac334c0b9da12d840e8cf42e458b"
+    "sha256": "6d3ce2c82e021203330df75220e59234ab7f1287050949c4e7a2e9312b328c8e"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/pmf-check.zip",
     "entries": 8,
-    "sha256": "8eda9d9519e7abbd244c82da34b0c109cf2755caaf2e84e918d9d33a08456af6"
+    "sha256": "de5df47d61e5c526d2f6b552a9e0f0431d567f7063b55b64b8901212a7fc3168"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/positioning-and-messaging.zip",
     "entries": 4,
-    "sha256": "f5245ca131ed27d62a9475c306e34ba035507921d8b2a237b0508a1c57e3ddaf"
+    "sha256": "398e7c854b6d18f72d48fe2337f762d8329d88ed3cd3bf771c3c816c3ecdffbb"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/pr-launch-pack.zip",
     "entries": 11,
-    "sha256": "66f2b113eadb9c58e7905f2aad78aa237304fdd60fcd0d94413efe8c257833c6"
+    "sha256": "45a04c09173081b4ed669aec02f9bd878e6ad1ebd545e96a6ba28282ecd11590"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/prompt-improver.zip",
     "entries": 4,
-    "sha256": "3f41ec456a17a36768af0584afcbcac6abb195f7aab909633ccf2513e9cf5695"
+    "sha256": "8f4257753fc0b7a60656e01952b569fb75a11d8d87ccfa2124227de4d8136168"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/qbr-prep.zip",
     "entries": 8,
-    "sha256": "5fb95bfd181394d190c2380e4e1d41507e1af55d4facb4b86875bec8fc20ef12"
+    "sha256": "b9b9f6c40b4820abbb8510fcf9582babf0e99dc6f4468df08aa04a619919d4e7"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/renewal-save-plan.zip",
     "entries": 8,
-    "sha256": "31bbb4e125c62d60318113be8c9c87fa44d391d5b953a70a83357c072b53bd52"
+    "sha256": "19540bd56dbcbc33b3e38336d3de7503d75ad0856711ada02b07e9eb03970700"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/sales-proposal-builder.zip",
     "entries": 8,
-    "sha256": "0ec8000ff6213f90eaa2cff2f22bfca321d3e9f930d5eef4a9c87e900c48c21f"
+    "sha256": "1e3e1dc50504e55104dc2c5b734b7f004a533cbb4f154c414f6a1edadbe1332c"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/sales-sequences.zip",
     "entries": 8,
-    "sha256": "8757a1b3807270948fa3096ee8eb9dfed00252e0271e585db57c2a14a2efefd1"
+    "sha256": "a04495608f9bd1d10973ec50043dd7b2338149e9237b9e0a2db8fb015f81a549"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/second-opinion-review.zip",
     "entries": 9,
-    "sha256": "39bf65b1f8f8b0b49f24e5bab39cdc9c89e7a1cfafb04fd7455fa609d4794da9"
+    "sha256": "946b326f19d1f97c804be85280df258898301a8d7b5903fb4e553ac168960548"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/social-media-management.zip",
     "entries": 7,
-    "sha256": "26e52159a0318768743fb96d2656cea5014787fc49f3321b299a35289fc3a171"
+    "sha256": "d3134fd367f4d2648dbaeb8c09f913484dead2919abb6f7ed8150a708216f965"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/upsell-and-expansion.zip",
     "entries": 8,
-    "sha256": "ebad7ba9ff46d97f6d32984ce7df04a6298e3bc3def3f6f806af1626d358cc62"
+    "sha256": "90ce6d047dc2295e9a6aa96838d07ef100b863f2f975f3b2858052b3e27bc057"
   }
 ]

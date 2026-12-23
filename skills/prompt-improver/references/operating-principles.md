@@ -16,7 +16,7 @@ Skills MUST run their full SOP. Skills MUST NOT shortcut for speed, politeness, 
 
 **What this means in practice:**
 - If a workflow has 9 steps, execute all 9. Do not collapse steps to save time.
-- If the scoring scoring methodology requires explicit calibration math, show the math.
+- If the scoring rubric requires explicit calibration math, show the math.
 - If the persona detection is ambiguous, resolve it via one clarifying question — do not default silently.
 - If the user says "quick" or "rushed," the skill may shorten the output format (top-10 instead of full 25, for example) but MUST NOT skip the SOP steps that generate the output.
 
