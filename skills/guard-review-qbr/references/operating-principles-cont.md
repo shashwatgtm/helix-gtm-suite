@@ -71,11 +71,11 @@ Current HARD STOP gates (apply Question Budget rules above when selecting which 
 
 | # | Gate | Trigger condition | Question to ask |
 |---|---|---|---|
-| 1 | Multi-country scope | User mentions DACH, Nordics, Benelux, Southern Europe, "all EU", or any other multi-country label | "[Region] usually means [countries]. Are you selling into all of them, or a subset? The output will differ." |
+| 1 | Market scope | User names a group such as DACH, the Nordics, Benelux, Southern Europe or “all EU” | "Which countries do you sell into?" Confirm the countries and apply the limits in Rule 2.3 before giving regional guidance. |
 | 2 | Non-English content request | User's market includes any non-English-speaking country AND user requests (or skill is tempted to auto-generate) prompts/copy/headings in that language | **REFUSAL, not confirmation.** Respond: "This toolkit generates English-only output at v1. I cannot produce [language] content, even on request. Your [market] prompts will be scoped to that market in English. Multilingual may ship in v2." Do not offer to proceed with user override. |
 | 3 | URL existence — **auto-verify first** | The skill is about to mark a URL as `[EXISTS]` in output, OR is about to hand off to another skill with a specific URL. **Protocol:** (a) The skill runs `web_fetch` on the URL first. (b) If fetch returns 200 OK → URL confirmed, no user question needed, proceed silently. (c) If fetch returns 404 → URL doesn't exist, silently change `[EXISTS]` to `[TO BUILD]`, no user question needed. (d) If fetch returns ambiguous result (403, 429, 500, redirect loop, timeout, or repeated failures) → THEN and only then ask the user. | Only raised if auto-verification is ambiguous: "I tried to verify [URL] but got [status/error]. Does this page exist? (yes = I'll mark it [EXISTS], no = I'll mark it [TO BUILD], or give me a corrected URL.)" |
 | 4 | Competitor verification | User names a competitor that the skill should verify is a real independent company (Rule 2.1) | "Is [competitor] a fully independent company, or part of your corporate group?" |
-| 5 | Regulated vertical | Skill detects a regulated vertical signal (fintech, legal-tech, edu-tech) without explicit user confirmation | "I'm detecting [vertical] signals. Confirm the specific regulatory regime you operate under so I can generate compliant content." |
+| 5 | Regulated vertical | A covered sector such as fintech, legal technology or education technology has an unconfirmed regulatory regime | "Which activity, country and regulatory regime apply?" For healthcare or health technology, state the exclusion in Rule 2.5 and stop. |
 
 **HARD STOP behavior:**
 - Ask the question, then stop generating
