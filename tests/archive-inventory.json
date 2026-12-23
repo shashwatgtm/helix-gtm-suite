@@ -147,13 +147,13 @@
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/helix-mcp-craft-content.zip",
     "entries": 4,
-    "sha256": "d3d63ee784597739a545de7526848258ce48ecfbef3bfb238b00f6a9448c3b92"
+    "sha256": "c6d03c3728f7fbd93351e10227727f7a2cc9e1953aaa259ee238d92fca26f963"
   },
   {
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/helix-mcp-craft-gtm.zip",
     "entries": 4,
-    "sha256": "882039d71579a59b50ffaf6dc700a16f6e99c5e23de483bdc018cd21b9de2a95"
+    "sha256": "aebe0ed2404cbd7da55cb5a9c3794e39bf3c2f0a1100a024b2fa2bc4dcfb5815"
   },
   {
     "repo": "helix-gtm-suite",
@@ -171,7 +171,7 @@
     "repo": "helix-gtm-suite",
     "file": "claude-ai-skill-zips/helix-mcp-impact-positioning.zip",
     "entries": 4,
-    "sha256": "05f3bd01c77665f88c14b709f058ac5311ee344345e2053e7ede3113edfdd74f"
+    "sha256": "60126d4be7eecb158ae852718325d355bd1b1594809af4a6fbba1ec3cefe5ec0"
   },
   {
     "repo": "helix-gtm-suite",

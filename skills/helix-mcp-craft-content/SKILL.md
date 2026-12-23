@@ -4,7 +4,7 @@ description: >
   Helps a B2B team decide what content to make and produce it: case studies, newsletters, webinar
   scripts, repurposed content, thought leadership series, testimonials and sales enablement content.
   Connects to the hosted CRAFT Content MCP connector at https://craft-content.gtmhelix.com/mcp (web
-  app: https://craft-content.gtmhelix.com/). 8 tools built on the CRAFT Framework. Created by
+  app: https://craft-content.gtmhelix.com/). 9 tools built on the CRAFT Framework. Created by
   Shashwat Ghosh, Co-Founder and Fractional CMO at Helix GTM Consulting.
 license: MIT
 metadata:
@@ -41,6 +41,7 @@ Read `references/operating-principles.md` and `references/plugin-specific-rules.
 - **testimonial_capture: Generate low-friction customer quote request templates and interview prompts.**
 - **sales_enablement_content: Produce one-pagers, follow-up sequences, and stage-specific buyer collateral.**
 - **craft_content_improver: Audit and sharpen existing B2B drafts using CRAFT constraints.**
+- **customer_result_to_content: Turn one approved customer result into a proof card, a case study, a post and a newsletter draft that keep its exact sentence.**
 
 ## Security, Privacy & Untrusted Input Guardrails (Anti-Prompt-Injection)
 

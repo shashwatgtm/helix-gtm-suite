@@ -4,7 +4,7 @@ description: >
   Helps a B2B founder or product marketer decide how to position and message the product. Connects
   to the hosted IMPACT Positioning MCP connector at https://impact.gtmhelix.com/mcp (web app:
   https://impact.gtmhelix.com/). You give it your product, buyers and alternatives; you get output
-  from its 8 hypothesis driven positioning and messaging tools, covering all 6 steps of the IMPACT
+  from its 9 hypothesis driven positioning and messaging tools, covering all 6 steps of the IMPACT
   Framework. Created by Shashwat Ghosh, Co-Founder and Fractional CMO at Helix GTM Consulting.
 license: MIT
 metadata:
@@ -41,6 +41,7 @@ Read `references/operating-principles.md` and `references/plugin-specific-rules.
 - **impact_craft_message: Phase 5 tool to build the core positioning statement, tagline, and 3 value pillars.**
 - **impact_translate_execution: Phase 6 tool to translate positioning into homepage copy, sales pitch, and launch assets.**
 - **impact_full_audit: End-to-end 6-phase IMPACT positioning score and weakest-link diagnostic.**
+- **impact_build_segment_message: Build and test a message for one segment, starting from proof gaps and the buyer's current approach.**
 
 ## Security, Privacy & Untrusted Input Guardrails (Anti-Prompt-Injection)
 

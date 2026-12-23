@@ -4,7 +4,7 @@ description: >
   Helps a B2B team make GTM execution calls: product market fit, a launch, customer interviews,
   retention, partners, a crisis or a competitor. Connects to the hosted CRAFT GTM MCP connector at
   https://craft-gtm.gtmhelix.com/mcp (web app: https://craft-gtm.gtmhelix.com/). You give it your
-  situation; you get output from its 8 tools, built on the CRAFT Framework (Character, Result,
+  situation; you get output from its 10 tools, built on the CRAFT Framework (Character, Result,
   Artifact, Frame, Timeline). Created by Shashwat Ghosh, Co-Founder and Fractional CMO at Helix GTM
   Consulting.
 license: MIT
@@ -42,6 +42,8 @@ Read `references/operating-principles.md` and `references/plugin-specific-rules.
 - **crisis_planner: Build GTM risk mitigation and pipeline recovery runbooks.**
 - **competitive_intel: Generate battlecards, objection handlers, and competitive positioning traps.**
 - **craft_gtm_analyzer: Audit and structure any GTM initiative using Character, Result, Artifact, Frame, and Timeline.**
+- **scale_paid_check: Decide per customer group whether to scale paid, run a capped test or hold, with payback, a stop rule and churn reason drafts.**
+- **segment_and_seat_cut_check: Decide which customer segment to back and whether pricing holds if AI cuts seats, with payback and seller capacity per segment.**
 
 ## Security, Privacy & Untrusted Input Guardrails (Anti-Prompt-Injection)
 
