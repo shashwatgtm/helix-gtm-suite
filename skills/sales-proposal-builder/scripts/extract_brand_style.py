@@ -17,19 +17,13 @@ Output:
 import argparse
 import json
 import os
-import re
 import sys
 import tempfile
 import zipfile
 from collections import Counter
 from pathlib import Path
 
-try:
-    import defusedxml.minidom as minidom
-    from xml.etree import ElementTree as ET
-except ImportError:
-    from xml.etree import ElementTree as ET
-    from xml.dom import minidom
+from xml.etree import ElementTree as ET
 
 
 # XML Namespaces
@@ -211,7 +205,6 @@ def _extract_pptx_style(tmp_path: Path, source_file: str) -> dict:
                         runs = paragraph.findall(".//a:r", NS)
                         for run in runs:
                             rpr = run.find("a:rPr", NS)
-                            text = run.find("a:t", NS)
                             if rpr is not None:
                                 # Font
                                 latin = rpr.find("a:latin", NS)

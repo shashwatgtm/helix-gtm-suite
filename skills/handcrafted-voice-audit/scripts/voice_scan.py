@@ -177,7 +177,7 @@ def scan(text, skip_quotes=False):
     def add(n, kind, severity, span, rule):
         flags.append({"line": n, "kind": kind, "severity": severity, "span": span, "rule": rule})
 
-    first_seen = second_seen = False
+    first_seen = False
     for n, raw in enumerate(lines, 1):
         line = mask_urls(mask_quotes(raw) if skip_quotes else raw)
         # curly apostrophes (from word processors and social editors) match the
@@ -213,7 +213,6 @@ def scan(text, skip_quotes=False):
         if re.match(r"^first\b[,:]?", stripped, re.IGNORECASE):
             first_seen = n
         if re.match(r"^(second|secondly)\b[,:]?", stripped, re.IGNORECASE) and first_seen:
-            second_seen = True
             add(n, "enumeration", "banned", stripped[:40], "no 'First... Second... Third...' enumeration in prose")
     joined = mask_urls(mask_quotes(text) if skip_quotes else text)
     for m in NOT_X_Y_RE.finditer(joined):
