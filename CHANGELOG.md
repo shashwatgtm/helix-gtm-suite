@@ -12,6 +12,7 @@ Branch: `claude/gemini-suite-restart-20261224`, cut from `main` at `8b8a121` (v1
 - `c96fb27` (`codex/fix2-suite-1-20261212`): regional and sector coverage in the five GUARD skills, CRLF aware ZIP build and archive test, new `tests/test_guard_scope.py`. Its GUARD wording supersedes PR #1 where the two overlap.
 
 ### Changed
+- Updated Hono to 4.13.28 in the lockfile, rebuilt the affected skill ZIP, removed four internal files and added ignore rules for local caches and system files.
 - Connector skills now match the live tool lists: `helix-mcp-craft-gtm` 10 tools (adds `scale_paid_check` and `segment_and_seat_cut_check`), `helix-mcp-craft-content` 9 tools (adds `customer_result_to_content`), `helix-mcp-impact-positioning` 9 tools (adds `impact_build_segment_message`).
 - Five customer success skills (`account-health-check`, `onboarding-plan`, `qbr-prep`, `renewal-save-plan`, `upsell-and-expansion`) synced from `shashwatgtm/b2b-customer-success`.
 - Repaired an earlier find and replace error in 64 skill files: "scoring scoring methodology" is "scoring rubric" again, and the banned word list in five GUARD `input-rules.md` files is restored.
