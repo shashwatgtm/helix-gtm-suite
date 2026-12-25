@@ -23,7 +23,7 @@ Run every command below in **Windows PowerShell** on your laptop (not inside Rai
 
 ### Step A — Create project folder
 ```powershell
-Set-Location C:\Users\shash
+Set-Location <local path>
 New-Item -ItemType Directory -Path .\mcp-ci-server -Force | Out-Null
 Set-Location .\mcp-ci-server
 ```

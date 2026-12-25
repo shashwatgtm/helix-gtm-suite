@@ -25,7 +25,7 @@
 - Added explicit note to not paste markdown fence lines in terminal.
 
 ## v1.4.6
-- Added a single copy-paste PowerShell block for end-to-end MCP setup in `C:\Users\shash`.
+- Added a single copy-paste PowerShell block for end-to-end MCP setup in `<local path>`.
 - Included session-aware `/sse` + `/messages` minimal MCP server example and connector URL instruction.
 
 ## v1.4.5
