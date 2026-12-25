@@ -1,7 +1,7 @@
 {
     "sessionId":  "helix-gtm-overnight-autonomous-run",
     "owner":  "Shashwat Ghosh",
-    "workspace":  "C:\\Users\\shash\\Documents\\Gemini Plugin and MCP",
+    "workspace":  "<local path>",
     "startedAt":  "2026-10-25T07:58:16.6146232+05:30",
     "updatedAt":  "2026-10-25T11:26:32.7175609+05:30",
     "lastCompletedStep":  "STEP5-MARKETPLACE-POLL-PASS-13",

@@ -1,6 +1,6 @@
 # Autonomous Overnight Session Log - Helix GTM Suite
 
-**Workspace**: `C:\Users\shash\Documents\Gemini Plugin and MCP`
+**Workspace**: `<local path>`
 **Policy**: Older Jan-Mar 2026 standalone repos untouched for Claude background check.
 
 ## Chronological Step Checkpoints
